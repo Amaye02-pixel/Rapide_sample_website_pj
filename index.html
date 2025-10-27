@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rapide — SaaS Landing (Custom Build)</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ================= NAV ================= -->
+  <header class="site-header container">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">●</span>
+      <span class="brand-text">Rapide</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#comparison">Comparison</a>
+      <a href="#blog" aria-disabled="true" class="muted">Blog</a>
+    </nav>
+    <div class="cta-group">
+      <a class="btn ghost" href="#contact">Contact Us</a>
+      <a class="btn primary" href="#trial">Try Rapide For Free</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="gridlines"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-content animate-on-scroll fade-up">
+        <div class="eyebrow">Smart Tasks, Better Results</div>
+        <h1>Your complete platform for project success</h1>
+        <p class="lead">
+          Transform team productivity with project tracking, task automation, and real‑time collaboration—
+          all in one elegant dashboard.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#trial">Try Rapide For Free</a>
+          <button class="btn soft" data-scroll="#features">
+            Explore Features
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"
+                stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="logos">
+        <div class="hero-content animate-on-scroll fade-up">
+          <p class="muted small">Over 5,000+ creative teams use Rapide</p>
+          <div class="logo-row">
+            <span class="logo-badge">Acme</span>
+            <span class="logo-badge">Nova</span>
+            <span class="logo-badge">Pixel</span>
+            <span class="logo-badge">Pulse</span>
+            <span class="logo-badge">Orbit</span>
+            <span class="logo-badge">Stackly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ui-screenshot" role="img" aria-label="Product dashboard preview">
+        <!-- Lightweight decorative dashboard mock -->
+        <div class="ui-side">
+          <div class="chip">
+            <img
+              src="https://cdn.prod.website-files.com/6899a7fdabaf03466a927cfb/689aeb5df5336029bc32cea1_Hero%20Content%20Icon%201.svg"
+              alt="Efficiency"> Efficiency
+          </div>
+          <p class="muted">Automate routine work and focus on impact.</p>
+          <div class="chip"><img
+              src="https://cdn.prod.website-files.com/6899a7fdabaf03466a927cfb/689aeb5e03eb1f154f77f2af_Hero%20Content%20Icon%202.svg"
+              alt="Collaboration">
+            Collaboration</div>
+          <p class="muted">Connect remote and in‑office teams in real time.</p>
+          <div class="chip"><img
+              src="https://cdn.prod.website-files.com/6899a7fdabaf03466a927cfb/689aeb5eb76a216ae4b84cf8_Hero%20Content%20Icon%203.svg"
+              alt="Scalability"> Scalability</div>
+          <p class="muted">Grow from startup to enterprise seamlessly.</p>
+        </div>
+        <div class="ui-main">
+          <div class="ui-toolbar">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="search"><input placeholder="Quick task search…" /></div>
+          </div>
+          <div class="ui-columns">
+            <div class="ui-card">
+              <h4>Backlog</h4>
+              <ul>
+                <li>Create brief</li>
+                <li>User interviews</li>
+                <li>Tech spike</li>
+              </ul>
+            </div>
+            <div class="ui-card">
+              <h4>In Progress</h4>
+              <ul>
+                <li>Design system</li>
+                <li>API gateway</li>
+              </ul>
+            </div>
+            <div class="ui-card">
+              <h4>Review</h4>
+              <ul>
+                <li>QA checklist</li>
+                <li>Perf audit</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section id="features" class="section container">
+    <header class="section-head">
+      <p class="eyebrow">Powerful Features</p>
+      <h2>Built for performance, designed for teams</h2>
+      <p class="muted max-600">From smart task assignment to actionable analytics, unlock features designed to
+        accelerate your team's success.</p>
+    </header>
+
+    <div class="feature-grid">
+      <article class="feature animate-on-scroll fade-up" data-delay="1">
+        <div class="feature-icon">📊</div>
+        <h3>Advanced analytics</h3>
+        <p>Real‑time tracking and predictive insights to make faster decisions.</p>
+      </article>
+      <article class="feature animate-on-scroll fade-up" data-delay="2">
+        <div class="feature-icon">🧭</div>
+        <h3>Project management</h3>
+        <p>Plan, execute, and deliver with complete visibility at every stage.</p>
+      </article>
+      <article class="feature animate-on-scroll fade-up" data-delay="3">
+        <div class="feature-icon">🧑‍💻</div>
+        <h3>Real‑time sync</h3>
+        <p>Edit together without conflicts. Your team always sees the latest.</p>
+      </article>
+      <article class="feature animate-on-scroll fade-up" data-delay="4">
+        <div class="feature-icon">📞</div>
+        <h3>24/7 support</h3>
+        <p>Global support with human experts—no bots when you need answers.</p>
+      </article>
+      <article class="feature animate-on-scroll fade-up" data-delay="5">
+        <div class="feature-icon">🗂️</div>
+        <h3>Offline access</h3>
+        <p>Keep working anywhere; changes sync automatically once online.</p>
+      </article>
+      <article class="feature animate-on-scroll fade-up" data-delay="6">
+        <div class="feature-icon">🔎</div>
+        <h3>Quick task search</h3>
+        <p>Lightning‑fast search to jump to people, projects, or files.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats section container">
+    <header class="section-head">
+      <p class="eyebrow">Proven Stats</p>
+      <h2>Reach superior industry benchmarks</h2>
+    </header>
+    <div class="stats-grid">
+      <div class="stat animate-on-scroll fade-up" data-delay="1">
+        <div class="stat-value">4.7★</div>
+        <div class="stat-label">Average user rating</div>
+      </div>
+      <div class="stat animate-on-scroll fade-up" data-delay="2">
+        <div class="stat-value">129%</div>
+        <div class="stat-label">Increase in engagement</div>
+      </div>
+      <div class="stat animate-on-scroll fade-up" data-delay="3">
+        <div class="stat-value">9.1M+</div>
+        <div class="stat-label">Projects managed</div>
+      </div>
+      <div class="stat animate-on-scroll fade-up" data-delay="4">
+        <div class="stat-value">256K</div>
+        <div class="stat-label">Team collaborations</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS (slider) ================= -->
+  <section class="section container testimonials">
+    <header class="section-head">
+      <p class="eyebrow">Users Feedback</p>
+      <h2>See why customers love using Rapide</h2>
+    </header>
+
+    <div class="slider" id="slider">
+      <button class="slider-nav prev" aria-label="Previous" data-dir="-1">‹</button>
+      <div class="slides">
+        <figure class="slide">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360'%3E%3Crect width='100%25' height='100%25' fill='%23e6e9ef'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter' font-size='24'%3ECustomer story%3C/text%3E%3C/svg%3E"
+            alt="Customer story thumbnail">
+          <figcaption>
+            <div class="video-meta">Mike’s journey with Rapide • 1:23</div>
+            <blockquote>“Rapide turned our chaotic delivery into smooth operations. Productivity rose 40% in two
+              months.”</blockquote>
+            <div class="cite">Mike Rodriguez — Head of Operations</div>
+          </figcaption>
+        </figure>
+        <figure class="slide">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360'%3E%3Crect width='100%25' height='100%25' fill='%23e6e9ef'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter' font-size='24'%3ECustomer story%3C/text%3E%3C/svg%3E"
+            alt="Customer story thumbnail">
+          <figcaption>
+            <div class="video-meta">Amira’s team • 2:04</div>
+            <blockquote>“Standups are shorter, handoffs are cleaner, and the roadmap finally stays green.”</blockquote>
+            <div class="cite">Amira Chen — Product Lead</div>
+          </figcaption>
+        </figure>
+        <figure class="slide">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360'%3E%3Crect width='100%25' height='100%25' fill='%23e6e9ef'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter' font-size='24'%3ECustomer story%3C/text%3E%3C/svg%3E"
+            alt="Customer story thumbnail">
+          <figcaption>
+            <div class="video-meta">Sanjay’s org • 1:58</div>
+            <blockquote>“We ship features faster without sacrificing quality. Rapide is the hub for our work.”
+            </blockquote>
+            <div class="cite">Sanjay Patel — CTO</div>
+          </figcaption>
+        </figure>
+      </div>
+      <button class="slider-nav next" aria-label="Next" data-dir="1">›</button>
+    </div>
+  </section>
+
+  <!-- ================= PRICING ================= -->
+  <section id="pricing" class="section container pricing">
+    <header class="section-head">
+      <p class="eyebrow">Pricing & Plans</p>
+      <h2>Start free, upgrade when ready</h2>
+      <div class="billing-toggle">
+        <span>Monthly</span>
+        <label class="switch">
+          <input id="billToggle" type="checkbox" aria-label="Toggle annual billing">
+          <span class="slider-round"></span>
+        </label>
+        <span>Annual <span class="badge">Save 20%</span></span>
+      </div>
+    </header>
+
+    <div class="price-grid" data-billing="monthly">
+      <article class="price-card">
+        <div class="price-head">
+          <h3>Starter</h3>
+          <div class="price"><span class="amount" data-month="0" data-year="0">$0</span> <span class="per">/mo</span>
+          </div>
+          <div class="muted small">No credit card required</div>
+        </div>
+        <ul class="features">
+          <li>Centralized employee database</li>
+          <li>Clock‑in/clock‑out</li>
+          <li>Applicant tracking system (ATS)</li>
+          <li>Learning management (LMS)</li>
+        </ul>
+        <a class="btn primary" href="#trial">Start 7‑day free trial</a>
+      </article>
+
+      <article class="price-card featured">
+        <div class="price-head">
+          <h3>Standard</h3>
+          <div class="price"><span class="amount" data-month="39" data-year="29">$39</span> <span class="per">/mo</span>
+          </div>
+          <div class="muted small">Best for growing teams</div>
+        </div>
+        <ul class="features">
+          <li>Everything in Starter</li>
+          <li>Unlimited collaborators</li>
+          <li>Advanced analytics</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn dark" href="#trial">Start 7‑day free trial</a>
+      </article>
+
+      <article class="price-card">
+        <div class="price-head">
+          <h3>Pro</h3>
+          <div class="price"><span class="amount" data-month="59" data-year="49">$59</span> <span class="per">/mo</span>
+          </div>
+          <div class="muted small">For fast‑moving orgs</div>
+        </div>
+        <ul class="features">
+          <li>Everything in Standard</li>
+          <li>Custom roles & SSO</li>
+          <li>Workflow automation</li>
+          <li>Audit logs & backups</li>
+        </ul>
+        <a class="btn primary" href="#trial">Start 7‑day free trial</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section container about">
+    <div class="about-inner">
+      <header>
+        <p class="eyebrow">About Us</p>
+        <h2>Building Rapide: from idea to impact</h2>
+        <p class="muted max-600">Rapide empowers teams with smart task management to streamline work, enhance
+          collaboration, and achieve success.</p>
+        <a class="btn ghost" href="#contact">Contact Us</a>
+      </header>
+      <aside class="about-stats">
+        <div class="about-card">
+          <div class="big">+12K</div>
+          <div class="small muted">Projects per month</div>
+        </div>
+        <div class="about-card">
+          <div class="big">+430</div>
+          <div class="small muted">Total clients</div>
+        </div>
+        <div class="about-card">
+          <div class="big">$45M</div>
+          <div class="small muted">Total revenue</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= COMPARISON ================= -->
+  <section id="comparison" class="section container comparison">
+    <header class="section-head">
+      <p class="eyebrow">Comparison</p>
+      <h2>What makes Rapide unique</h2>
+      <p class="muted max-600">See why Rapide delivers faster results, advanced features, and effortless user experience
+        compared to competitors.</p>
+    </header>
+    <div class="compare-table" role="table" aria-label="Feature comparison">
+      <div class="row head" role="row">
+        <div class="cell" role="columnheader">Features</div>
+        <div class="cell" role="columnheader">Rapide</div>
+        <div class="cell" role="columnheader">Other platforms</div>
+      </div>
+      <div class="row" role="row">
+        <div class="cell">Real‑time collaboration</div>
+        <div class="cell yes">✓</div>
+        <div class="cell">—</div>
+      </div>
+      <div class="row" role="row">
+        <div class="cell">Predictive analytics</div>
+        <div class="cell yes">✓</div>
+        <div class="cell">—</div>
+      </div>
+      <div class="row" role="row">
+        <div class="cell">Workflow automation</div>
+        <div class="cell yes">✓</div>
+        <div class="cell">Limited</div>
+      </div>
+      <div class="row" role="row">
+        <div class="cell">SSO & Role based access</div>
+        <div class="cell yes">✓</div>
+        <div class="cell">Add‑on</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section id="trial" class="cta">
+    <div class="container cta-inner">
+      <div>
+        <h2>Ready to ship work faster?</h2>
+        <p class="muted">Start your 7‑day trial. No credit card required.</p>
+      </div>
+      <form class="cta-form" onsubmit="return false">
+        <input type="email" placeholder="Enter your email" aria-label="Email">
+        <button class="btn dark">Get started</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand"><span class="brand-mark">●</span><span class="brand-text">Rapide</span></div>
+        <p class="muted small">Design‑forward project platform crafted for teams that move quickly.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-meta muted small">
+        <span>© <span id="year"></span> Rapide, Inc.</span>
+        <a href="#" class="muted">Privacy</a>
+        <a href="#" class="muted">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
